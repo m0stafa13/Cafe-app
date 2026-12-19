@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plain light theme. Only the top bar color and the dialog button color are changed. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimaryDark">#4E342E</item>
+        <item name="colorAccent">#795548</item>
+    </style>
+</resources>

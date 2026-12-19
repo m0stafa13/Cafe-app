@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\drawable_item_tea.png.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\drawable\\item_tea.png"
+    },
+    {
+        "merged": "com.cozycafe.app-debug-23:/layout_activity_signup.xml.flat",
+        "source": "com.cozycafe.app-main-25:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\drawable_item_croissant.png.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\drawable\\item_croissant.png"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\drawable_item_espresso.png.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\drawable\\item_espresso.png"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\drawable_item_cheesecake.png.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\drawable\\item_cheesecake.png"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\layout_activity_menu.xml.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\layout\\activity_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\layout_activity_order.xml.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\layout\\activity_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\drawable_item_cappuccino.png.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\drawable\\item_cappuccino.png"
+    },
+    {
+        "merged": "com.cozycafe.app-debug-23:/layout_activity_login.xml.flat",
+        "source": "com.cozycafe.app-main-25:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\drawable_item_latte.png.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\drawable\\item_latte.png"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-debug-23:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\mosma\\.gradle\\daemon\\8.7\\com.cozycafe.app-main-25:\\layout\\activity_login.xml"
+    }
+]

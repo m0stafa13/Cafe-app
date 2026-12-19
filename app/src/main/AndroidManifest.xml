@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="Cozy Cafe"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <!-- Page 1: Splash (opens first) -->
+        <activity android:name=".SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Page 2: Login -->
+        <activity android:name=".LoginActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Page 3: Sign Up -->
+        <activity android:name=".SignUpActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Page 4: Menu -->
+        <activity android:name=".MenuActivity" android:exported="false" />
+
+        <!-- Page 5: Order -->
+        <activity android:name=".OrderActivity" android:exported="false" />
+    </application>
+</manifest>
